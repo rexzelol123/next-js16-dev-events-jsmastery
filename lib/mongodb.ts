@@ -38,7 +38,11 @@ async function connectDB(): Promise<typeof mongoose> {
     // Validate MongoDB URI exists
     if (!MONGODB_URI) {
       throw new Error(
+<<<<<<< HEAD
         'Please define the MONGODB_URI environment variable inside .env.local'
+=======
+          'Please define the MONGODB_URI environment variable inside .env.local'
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
       );
     }
     const options = {
@@ -63,4 +67,8 @@ async function connectDB(): Promise<typeof mongoose> {
   return cached.conn;
 }
 
+<<<<<<< HEAD
 export default connectDB;
+=======
+export default connectDB;
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f

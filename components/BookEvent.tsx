@@ -45,4 +45,8 @@ const BookEvent = ({ eventId, slug }: { eventId: string, slug: string;}) => {
         </div>
     )
 }
+<<<<<<< HEAD
 export default BookEvent
+=======
+export default BookEvent
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f

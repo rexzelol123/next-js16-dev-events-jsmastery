@@ -3,6 +3,11 @@
 /workspace.xml
 # Editor-based HTTP Client requests
 /httpRequests/
+<<<<<<< HEAD
+=======
+# Ignored default folder with query files
+/queries/
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml

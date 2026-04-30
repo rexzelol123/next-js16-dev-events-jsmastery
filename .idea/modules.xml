@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/nextjs-crash-course.iml" filepath="$PROJECT_DIR$/.idea/nextjs-crash-course.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/nextjs16-project.iml" filepath="$PROJECT_DIR$/.idea/nextjs16-project.iml" />
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
     </modules>
   </component>
 </project>

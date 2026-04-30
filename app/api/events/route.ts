@@ -44,6 +44,11 @@ export async function POST(req: NextRequest) {
             agenda: agenda,
         });
 
+<<<<<<< HEAD
+=======
+        //const createdEvent = await Event.create(event);
+
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
         return NextResponse.json({ message: 'Event created successfully', event: createdEvent }, { status: 201 });
     } catch (e) {
         console.error(e);
@@ -61,4 +66,8 @@ export async function GET() {
     } catch (e) {
         return NextResponse.json({ message: 'Event fetching failed', error: e }, { status: 500 });
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f

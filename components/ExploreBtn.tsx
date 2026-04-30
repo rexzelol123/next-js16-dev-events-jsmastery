@@ -13,4 +13,8 @@ const ExploreBtn = () => {
     )
 }
 
+<<<<<<< HEAD
 export default ExploreBtn
+=======
+export default ExploreBtn
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f

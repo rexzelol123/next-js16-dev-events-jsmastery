@@ -36,4 +36,8 @@ const EventCard = ({ title, image, slug, location, date, time }: Props) => {
     )
 }
 
+<<<<<<< HEAD
 export default EventCard
+=======
+export default EventCard
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f

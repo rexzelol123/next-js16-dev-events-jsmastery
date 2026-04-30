@@ -1,6 +1,10 @@
 {
   "$schema": "https://ui.shadcn.com/schema.json",
+<<<<<<< HEAD
   "style": "new-york",
+=======
+  "style": "radix-nova",
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
   "rsc": true,
   "tsx": true,
   "tailwind": {
@@ -11,6 +15,10 @@
     "prefix": ""
   },
   "iconLibrary": "lucide",
+<<<<<<< HEAD
+=======
+  "rtl": false,
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
   "aliases": {
     "components": "@/components",
     "utils": "@/lib/utils",
@@ -18,5 +26,13 @@
     "lib": "@/lib",
     "hooks": "@/hooks"
   },
+<<<<<<< HEAD
   "registries": {}
+=======
+  "menuColor": "default",
+  "menuAccent": "subtle",
+  "registries": {
+    "@react-bits": "https://reactbits.dev/r/{name}.json"
+  }
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
 }

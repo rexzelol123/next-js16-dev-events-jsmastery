@@ -29,4 +29,8 @@ const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
 };
 
+<<<<<<< HEAD
 export default nextConfig;
+=======
+export default nextConfig;
+>>>>>>> 3763c1e46b35262f9c743b9fb5ba9b09c1ff261f
